@@ -1,6 +1,6 @@
 # Arpeggio
 ---
-![render](https://github.com/dom32069/arpeggio/blob/main/Assets/a652b969-c6bf-4641-8291-df040272f857.PNG)
+![image](https://github.com/dom32069/arpeggio/blob/main/Assets/a652b969-c6bf-4641-8291-df040272f857.PNG)
 A open source keyboard project offering 65% form factor with additional southpaw tenkey.
 
 #### content overview
@@ -16,7 +16,7 @@ A open source keyboard project offering 65% form factor with additional southpaw
 ---
 #### Plate
 #### Soldered PCB
-Layout Compatibility
+Layout Compatibility:
 ![image](https://github.com/dom32069/arpeggio/blob/main/Assets/keyboard-layout%20(3).png)
 #### Hotswap PCB
 #### Hall Effect PCB
