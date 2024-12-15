@@ -4,7 +4,7 @@ A open source keyboard project offering 65% form factor with additional southpaw
 ![render](https://github.com/dom32069/arpeggio/blob/main/Assets/a652b969-c6bf-4641-8291-df040272f857.PNG)
 #### content overview
 * PCB production, fabrication, and design files
-* 3 options of PCBs: soldered, hotswap, and hall efect.
+* 3 options of PCBs: soldered, hotswap, and hall effect.
 * Plate files
 #### features
 * Compatible with [Unified Daughterboard](https://github.com/Unified-Daughterboard/)
