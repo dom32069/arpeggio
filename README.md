@@ -17,8 +17,23 @@ A open source keyboard project offering 65% form factor with additional southpaw
 #### Plate
 #### Soldered PCB
 Layout Compatibility:
----
 ![image](https://github.com/dom32069/arpeggio/blob/main/Assets/keyboard-layout%20(3).png)
+Kicad Design Files: []()
+Production Files: []()
+Fabrication files: []()
+
 #### Hotswap PCB
+Layout Compatibility:
+![image]()
+Kicad Design Files: []()
+Production Files: []()
+Fabrication files: []()
+
 #### Hall Effect PCB
+Layout Compatibility:
+![image]()
+Kicad Design Files: []()
+Production Files: []()
+Fabrication files: []()
+
 ---
